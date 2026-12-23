@@ -1,6 +1,6 @@
 # Hi, I'm Stevenson
 
-I'm a product lead in digital identity and authentication, based in Dallas, with 13+ years in banking and fintech. Outside of work, I build things to understand how they work, often with AI coding tools.
+I'm a Product Lead in digital identity and authentication, born in Venezuela grew up in Hong Kong & California currently based in Texas Dallas, with 13+ years in banking and fintech. Outside of work, I build things to understand how they work, often with AI coding tools.
 
 ### Projects
 
