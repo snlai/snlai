@@ -4,7 +4,7 @@ I'm a product lead in digital identity and authentication, based in Dallas, with
 
 ### Projects
 
-- **Home cloud server**: a 2017 MacBook Pro turned into a private photo and media server with Debian, Docker and Tailscale
+- **Homebrewed Cloud Server**: a 2017 MacBook Pro turned into a private photo and media server with Debian, Docker and Tailscale
 - **[Pokémon Card Finder](https://github.com/snlai/pokemon-cards)**: search cards across languages, plus a Pokédex. [Try it](https://snlai.github.io/pokemon-cards/)
   
 
